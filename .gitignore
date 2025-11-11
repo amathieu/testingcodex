@@ -1,0 +1,4 @@
+__pycache__/
+heartplan_data.json
+*.py[cod]
+.DS_Store
